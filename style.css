@@ -1,0 +1,282 @@
+    body {
+      margin: 0; padding: 0;
+      font-family: Arial, sans-serif;
+        background: #d9d6d6;
+      color: #ddd;
+    }
+    header {
+      padding: 25px 20px 10px;
+      background: #000;
+      color: #27ae60;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+    header p.tagline {
+      margin: 5px 0 0;
+      font-style: italic;
+      color: #3ecf3e;
+      font-weight: 600;
+    }
+    /* شريط البحث */
+    .search-bar-wrapper {
+      width: 100%;
+      background-color: #000000;
+      padding: 12px 40px;
+      box-sizing: border-box;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: center;
+      border-bottom: 2px solid #27ae60;
+    }
+    .search-bar-wrapper form {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+    }
+    .search-bar-wrapper input[type="text"] {
+      flex-grow: 1;
+      padding: 10px 15px;
+      border-radius: 4px 0 0 4px;
+      border: none;
+      font-size: 1.1rem;
+      outline: none;
+    }
+    .search-bar-wrapper button {
+      padding: 10px 25px;
+      background: #27ae60;
+      border: none;
+      border-radius: 0 4px 4px 0;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-size: 1rem;
+    }
+    .search-bar-wrapper button:hover {
+      background: #1b6e27;
+    }
+    /* الـ navbar */
+    nav {
+      background: #000;
+      border-bottom: 2px solid #27ae60;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0; padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+    }
+    nav ul li {
+      display: inline-block;
+    }
+    nav ul li a {
+      color: #27ae60;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      padding: 15px 10px;
+      display: block;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    nav ul li a:hover {
+      background: #27ae60;
+      color: #000;
+      border-radius: 4px;
+    }
+    /* أقسام الأخبار */
+    main {
+      max-width: 960px;
+      margin: 30px auto 60px;
+      padding: 0 20px;
+    }
+    section.category {
+      margin-bottom: 40px;
+    }
+    section.category h2 {
+      border-left: 5px solid #27ae60;
+      padding-left: 12px;
+      margin-bottom: 18px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #3ecf3e;
+    }
+    section.category ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+    section.category ul li {
+      padding: 15px 12px;
+      border-bottom: 1px solid #444;
+    }
+    section.category ul li:last-child {
+      border-bottom: none;
+    }
+    section.category ul li a {
+      color: #393838;
+      font-size: 1.15rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+    section.category ul li a:hover {
+      color: #27ae60;
+      text-decoration: underline;
+    }
+
+  
+    .search-results {
+      max-width: 960px;
+      margin: 20px auto;
+      padding: 0 20px;
+      background: #222;
+      border-radius: 6px;
+      box-shadow: 0 0 8px #1f1f1f;
+    }
+    .search-results h2 {
+      color: #27ae60;
+      margin: 15px 0 10px 0;
+      padding-left: 0px;
+      border-left: 5px solid #27ae60;
+      font-weight: 700;
+    }
+    .search-results ul {
+      list-style: none;
+      margin: 0; padding: 0 12px 15px 12px;
+    }
+    .search-results ul li {
+      margin-bottom: 10px;
+    }
+    .search-results ul li a {
+      color: #ddd;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+    .search-results ul li a:hover {
+      color: #3ecf3e;
+      text-decoration: underline;
+    }
+    /* الإعلان */
+    .ads-section {
+      max-width: 960px;
+      margin: 0 auto 40px;
+      padding: 15px 20px;
+      background-color: #1b1b1b;
+      color: #27ae60;
+      font-weight: 700;
+      border: 2px solid #27ae60;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 1.1rem;
+      box-shadow: 0 0 10px #1b6e27;
+    }
+    /* الفوتر */
+    footer {
+      background: #000;
+      color: #27ae60;
+      font-weight: 600;
+      font-size: 1rem;
+      text-align: center;
+      padding: 18px 15px;
+      border-top: 2px solid #27ae60;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav ul li a {
+        padding: 12px 6px;
+      }
+      .search-bar-wrapper form {
+        max-width: 100%;
+
+  }}
+
+h1 {
+  text-align: center;
+  color: #004d00; /* أخضر داكن */
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.category-list a {
+  background-color: #000; /* أسود */
+  color: #a3d9a5; /* أخضر فاتح */
+  padding: 10px 22px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.category-list a:hover {
+  background-color: #004d00;
+  color: #e1f5e1;
+  box-shadow: 0 0 10px #004d00;
+}
+
+.article-item {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.article-item a {
+  font-size: 1.25em;
+  color: #004d00;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.article-item a:hover {
+  text-decoration: underline;
+  color: #007700;
+}
+
+.article-excerpt {
+  margin-top: 10px;
+  color: #555;
+  line-height: 1.5;
+  font-size: 1em;
+}
+
+h2 {
+  text-align: center;
+  color: #004d00;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  font-size: 1.1em;
+}
